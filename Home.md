@@ -27,7 +27,7 @@ Welcome to the deepdrive wiki!
 # [Optional - baseline agent requirements]()  
 
 * CUDA capable GPU (tested and developed on 970, 1070, and 1060's)
-* Tensorflow 1.1+ [See Tensorflow install tips](https://github.com/deepdrive/deepdrive#tensorflow-install-tips)
+* Tensorflow 1.1+ [See Tensorflow install tips](https://github.com/kaiyuryozin/deepdrive/wiki/%E6%9C%AC%E6%96%87#tensorflow-install-tips)
 
 # [Install]()  
 
@@ -54,7 +54,7 @@ python install.py
 
 ## 　[Cloud]()  
 
-すでにTensorflowがインストールされているPaperspaceのML-in-a-Box Linuxパブリックテンプレートをテストしました。
+すでにTensorflowがインストールされているPaperspaceのML-in-a-Box Linuxパブリックテンプレートでテストしました。
 ```
 python install.py
 ```
