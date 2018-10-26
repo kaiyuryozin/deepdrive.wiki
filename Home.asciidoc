@@ -1,6 +1,7 @@
 Welcome to the deepdrive wiki!
 
-# [Deepdrive]()
+[Deepdrive]()
+
 * [Simulator requirements]()  
 * [Optional - baseline agent requirements]()  
 * [Install]()  
@@ -15,11 +16,9 @@ Welcome to the deepdrive wiki!
 * [OpenGL]()  
 * [Citing]()  
 * [Thanks]()  
-  
-  
-  
 
 
+  
 # [Simulator requirements]()  
 
 * Linux or Windows
